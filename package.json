@@ -1,0 +1,17 @@
+{
+  "name": "geopolitics-news-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web dashboard mapping newsdata.io geopolitics headlines into a country graph, timeline, and sentiment view",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}
